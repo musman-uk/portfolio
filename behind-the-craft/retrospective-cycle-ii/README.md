@@ -41,19 +41,19 @@ The act of bringing a small world to completion provided more insight into scope
 than any unfinished prototype could. A Gentle Lantern's Trail became a lesson in how visual rhythm and spatial design  
 shape the player’s emotional experience.  
 
-**LogTidy**  
-LogTidy revealed how much clarity matters in developer tooling. The project demonstrated that predictable  
+**LogTidier**  
+LogTidier revealed how much clarity matters in developer tooling. The project demonstrated that predictable  
 behaviour, fixed schema output, and minimal friction are essential for trust. It also taught me that a tool  
 becomes meaningful when it respects the user’s time. The process reinforced my belief that software should  
 feel calm rather than chaotic, and that good tooling often becomes invisible because it simply works.  
-LogTidy showed me that precision and empathy are not opposites. They can coexist in the design of a command  
+LogTidier showed me that precision and empathy are not opposites. They can coexist in the design of a command  
 line tool.  
 
-**FrictionDetect**  
-FrictionDetect highlighted the importance of naming, structure, and intention. The project revealed how  
+**FrictionPointer**  
+FrictionPointer highlighted the importance of naming, structure, and intention. The project revealed how  
 diagnostic tools must balance detail with readability, and how small design choices such as field order,  
 terminology, and spacing shape the user’s mental model. It also taught me that tools can reduce cognitive  
-load when they present information with clarity. FrictionDetect became a reminder that developer tools are  
+load when they present information with clarity. FrictionPointer became a reminder that developer tools are  
 not only technical artefacts. They are communication systems that influence how users understand their  
 environment.  
 
@@ -94,4 +94,4 @@ I also want to explore how my tools, games, and web artefacts can inform one ano
 The intersections between them feel like fertile ground where new ideas can emerge naturally.  
 Finally, Cycle II reminded me that my work is guided by values as much as by technique.  
 Clarity, restraint, and attentiveness will continue to shape the projects ahead, not as rules but as  
-principles that make the work feel honest and grounded.  
+principles that make the work feel honest and grounded.

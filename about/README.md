@@ -1,7 +1,10 @@
 <!--
-                                                        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
-                                                        Bismillah ir-Rahman ir-Rahim
-                                                        In the name of God, the Most Gracious, the Most Merciful
+
+بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+𝐵𝑖𝑠𝑚𝑖𝑙𝑙𝑎ℎ 𝑖𝑟-𝑅𝑎ℎ𝑚𝑎𝑛 𝑖𝑟-𝑅𝑎ℎ𝑖𝑚
+
+In the name of God, the Most Gracious, the Most Merciful
+
 -->
 
 ## 📖 About  
@@ -22,7 +25,10 @@ truly appreciated. I hope something here has resonated with you, and I
 wholeheartedly wish you success and fulfilment in your own journey.
 
 <!--
-                                                        إِنْ شَاءَ اللَّهُ
-                                                        Insha'Allah
-                                                        God willing
+إِنْ شَاءَ اللَّهُ
+
+𝐼𝑛𝑠ℎ𝑎'𝐴𝑙𝑙𝑎ℎ
+
+God willing
+
 -->

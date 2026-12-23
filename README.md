@@ -1,5 +1,5 @@
 <!--
-                                                        اَلسَّلَامُ عَلَيْكُمْ، ساتھی قاری
+                                                                                                                                              اَلسَّلَامُ عَلَيْكُمْ، ساتھی قاری
                                                         As-salamu alaykum, saathi qari
                                                         Peace be upon you, fellow reader
 -->

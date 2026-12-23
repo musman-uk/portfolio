@@ -26,8 +26,8 @@ truly appreciated. I hope something here has resonated with you, and I
 wholeheartedly wish you success and fulfilment in your own journey.
 
 <!--
-إِنْ شَاءَ اللَّهُ
 
+إِنْ شَاءَ اللَّهُ
 
 𝐼𝑛𝑠ℎ𝑎'𝐴𝑙𝑙𝑎ℎ
 

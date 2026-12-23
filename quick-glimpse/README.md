@@ -1,8 +1,7 @@
 ## 🪟 Quick Glimpse
 
-| **Title** | **Description** | **Link** |
-|-----------|------------------|----------|
-| 🎵 An Instrument Notebook | A published work that is a website experimenting with imagery, interaction, and musical expression through instruments | [View](https://musman-uk.github.io/an-instrument-notebook/) |
-| 📚 Documentation Makeover | An exploratory project exploring clarity, structure, and narrative in technical documentation | [View](../exploratory-projects/documentation-makeover/README.md) |
-| 🔢 Unit Converter | A guided project that converts between metric and imperial units with real-time input validation | [View](https://musman-uk.github.io/guided-projects-live-demos/unit-converter/index.html) |
-| ✈️ Guided Projects Migration | A behind the craft write up on restructuring, organising, and migrating guided projects into this portfolio | [View](../behind-the-craft/guided-projects-migration/README.md) |
+| Section | Piece |
+|---|---|
+| 🗞️ [Published Work](../published-work/README.md) | 🎵 [An Instrument Notebook](https://musman-uk.github.io/an-instrument-notebook/) – [Full Details](https://github.com/musman-uk/an-instrument-notebook)<br>An interactive website exploring the imagery and voices of musical instruments<br><br>🏮 [A Gentle Lantern's Trail](https://musman-uk.itch.io/a-gentle-lanterns-trail) – [Full Details](https://github.com/musman-uk/a-gentle-lanterns-trail)<br>A small 2D narrative game guiding a lantern along a leisurely road home<br><br>🧹 [LogTidier](https://github.com/musman-uk/logtidier/releases/tag/v0.2.0) – [Full Details](https://github.com/musman-uk/logtidier)<br>A command-line utility turning tangled logs into clear, structured lines |
+| 🎨 [Exploratory Projects](../exploratory-projects/README.md) | 📚 [Documentation Makeover](../exploratory-projects/documentation-makeover/README.md)<br>A project examining clarity, structure, and narrative in technical documentation |
+| 🔍 [Behind the Craft](../behind-the-craft/README.md) | ✈️ [Guided Projects Migration](../behind-the-craft/guided-projects-migration/README.md)<br>A write-up on restructuring, organising, and migrating guided projects into this portfolio |

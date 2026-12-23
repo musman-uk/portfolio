@@ -1,7 +1,11 @@
 <!--
-                                                        اَلسَّلَامُ عَلَيْكُمْ، ساتھی قاری
-                                                        As-salamu alaykum, saathi qari
-                                                        Peace be upon you, fellow reader
+
+اَلسَّلَامُ عَلَيْكُمْ، ساتھی قاری
+
+𝐴𝑠-𝑠𝑎𝑙𝑎𝑚𝑢 𝑎𝑙𝑎𝑦𝑘𝑢𝑚, 𝑠𝑎𝑎𝑡ℎ𝑖 𝑞𝑎𝑟𝑖
+
+Peace be upon you, fellow reader
+
 -->
 
 # Welcome to my portfolio 📂
